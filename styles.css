@@ -1,0 +1,179 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#000000,#111827,#000000);
+    color:white;
+    padding:30px;
+}
+
+/* Main Heading */
+
+h1{
+    text-align:center;
+    font-size:3.5rem;
+    color:#ffffff;
+    margin-bottom:20px;
+    letter-spacing:1px;
+    text-shadow:0 0 20px rgba(255,0,0,0.7);
+}
+
+/* Description */
+
+h1+p{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    color:#b3b3b3;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* Buttons */
+
+button{
+    background:linear-gradient(135deg,#e50914,#b20710);
+    color:white;
+    border:none;
+    padding:14px 25px;
+    border-radius:8px;
+    margin:10px 5px;
+    cursor:pointer;
+    font-weight:600;
+    transition:all .4s ease;
+    box-shadow:0 8px 20px rgba(229,9,20,.3);
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 15px 30px rgba(229,9,20,.5);
+}
+
+/* Section Titles */
+
+h2{
+    margin-top:40px;
+    margin-bottom:20px;
+    color:#00c2ff;
+    font-size:2rem;
+    border-left:5px solid #00c2ff;
+    padding-left:15px;
+}
+
+/* Paragraphs */
+
+p{
+    color:#d1d5db;
+    line-height:1.7;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+/* Horizontal line */
+
+hr{
+    border:none;
+    height:1px;
+    background:linear-gradient(to right,transparent,#444,transparent);
+    margin:35px 0;
+}
+
+/* Images */
+
+img{
+    border-radius:14px;
+    object-fit:cover;
+    transition:all .5s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+    margin-right:12px;
+}
+
+img:hover{
+    transform:scale(1.05);
+    box-shadow:0 15px 35px rgba(255,255,255,.15);
+}
+
+/* Videos */
+
+video{
+    border-radius:14px;
+    transition:all .5s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+
+video:hover{
+    transform:scale(1.05);
+    box-shadow:0 15px 35px rgba(0,194,255,.25);
+}
+
+/* Audio Players */
+
+audio{
+    width:100%;
+    max-width:500px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+/* Trailer descriptions */
+
+video + p{
+    max-width:900px;
+    background:#181818;
+    padding:15px;
+    border-radius:10px;
+    border-left:4px solid #00c2ff;
+    margin-bottom:30px;
+}
+
+/* Deleted Text */
+
+del{
+    color:#ff4d4d;
+    font-weight:bold;
+}
+
+/* Smooth Scroll */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* Glass Effect Feel */
+
+h2,
+video+p{
+    backdrop-filter:blur(10px);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    img,
+    video{
+        width:100%;
+        height:auto;
+        margin-bottom:15px;
+    }
+
+    button{
+        width:100%;
+    }
+}
